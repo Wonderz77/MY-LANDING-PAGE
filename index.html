@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wonderz Travel Agency</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-plane-departure me-2"></i>Wonderz Travel
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#destinations">Destinations</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#tours">Tours</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="row justify-content-center align-items-center min-vh-100">
+                <div class="col-lg-8 text-center hero-content">
+                    <h1 class="display-3 fw-bold mb-4">Discover Your Next Adventure</h1>
+                    <p class="lead mb-5">Explore breathtaking destinations and create unforgettable memories with Wonderz Travel Agency</p>
+                    <a href="#destinations" class="btn btn-primary btn-lg px-5 py-3">Explore Destinations</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinations" class="py-5">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="display-5 fw-bold mb-3">Popular Destinations</h2>
+                    <p class="lead text-muted">Discover the world's most captivating places</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <!-- Destination 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card destination-card h-100 shadow">
+                        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800&h=600&fit=crop" class="card-img-top" alt="Paris">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Paris, France</h5>
+                            <p class="card-text">Experience the romance of the City of Light. From the Eiffel Tower to charming cafés, Paris offers an unforgettable blend of culture, art, and cuisine.</p>
+                            <a href="#" class="btn btn-outline-primary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Destination 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card destination-card h-100 shadow">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&h=600&fit=crop" class="card-img-top" alt="Bali">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Bali, Indonesia</h5>
+                            <p class="card-text">Immerse yourself in tropical paradise. Crystal-clear waters, lush rice terraces, and ancient temples await in this island sanctuary of peace and beauty.</p>
+                            <a href="#" class="btn btn-outline-primary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Destination 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card destination-card h-100 shadow">
+                        <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=800&h=600&fit=crop" class="card-img-top" alt="Tokyo">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Tokyo, Japan</h5>
+                            <p class="card-text">Dive into a world where tradition meets innovation. Explore vibrant neighborhoods, taste exquisite cuisine, and witness the perfect harmony of old and new.</p>
+                            <a href="#" class="btn btn-outline-primary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tours Section -->
+    <section id="tours" class="py-5 bg-light">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="display-5 fw-bold mb-3">Tour Packages</h2>
+                    <p class="lead text-muted">Curated experiences for every traveler</p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion" id="toursAccordion">
+                        <!-- Tour 1 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#tour1">
+                                    <i class="fas fa-mountain me-3 text-primary"></i>
+                                    <strong>European Grand Tour - 14 Days</strong>
+                                </button>
+                            </h2>
+                            <div id="tour1" class="accordion-collapse collapse show" data-bs-parent="#toursAccordion">
+                                <div class="accordion-body">
+                                    <p>Experience the best of Europe with visits to Paris, Rome, Barcelona, and Amsterdam. Enjoy guided tours, luxury accommodations, and authentic local experiences.</p>
+                                    <ul class="list-unstyled mb-3">
+                                        <li><i class="fas fa-check text-success me-2"></i>4-star hotels included</li>
+                                        <li><i class="fas fa-check text-success me-2"></i>Daily breakfast & select dinners</li>
+                                        <li><i class="fas fa-check text-success me-2"></i>Expert local guides</li>
+                                    </ul>
+                                    <p class="fw-bold mb-2">Starting from $3,299 per person</p>
+                                    <a href="#contact" class="btn btn-primary">View Details</a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Tour 2 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#tour2">
+                                    <i class="fas fa-umbrella-beach me-3 text-primary"></i>
+                                    <strong>Tropical Island Escape - 7 Days</strong>
+                                </button>
+                            </h2>
+                            <div id="tour2" class="accordion-collapse collapse" data-bs-parent="#toursAccordion">
+                                <div class="accordion-body">
+                                    <p>Relax in paradise with our all-inclusive island getaway. Pristine beaches, water sports, spa treatments, and gourmet dining await you in the Maldives.</p>
+                                    <ul class="list-unstyled mb-3">
+                                        <li><i class="fas fa-check text-success me-2"></i>Beachfront villa accommodation</li>
+                                        <li><i class="fas fa-check text-success me-2"></i>All meals & beverages included</li>
+                                        <li><i class="fas fa-check text-success me-2"></i>Complimentary water activities</li>
+                                    </ul>
+                                    <p class="fw-bold mb-2">Starting from $2,599 per person</p>
+                                    <a href="#contact" class="btn btn-primary">View Details</a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Tour 3 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#tour3">
+                                    <i class="fas fa-hiking me-3 text-primary"></i>
+                                    <strong>Asian Adventure Circuit - 10 Days</strong>
+                                </button>
+                            </h2>
+                            <div id="tour3" class="accordion-collapse collapse" data-bs-parent="#toursAccordion">
+                                <div class="accordion-body">
+                                    <p>Discover the wonders of Asia through Tokyo, Bangkok, and Singapore. Experience ancient temples, modern marvels, and incredible cuisine on this cultural journey.</p>
+                                    <ul class="list-unstyled mb-3">
+                                        <li><i class="fas fa-check text-success me-2"></i>Boutique hotel stays</li>
+                                        <li><i class="fas fa-check text-success me-2"></i>Cultural workshops included</li>
+                                        <li><i class="fas fa-check text-success me-2"></i>Private city tours</li>
+                                    </ul>
+                                    <p class="fw-bold mb-2">Starting from $2,899 per person</p>
+                                    <a href="#contact" class="btn btn-primary">View Details</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="display-5 fw-bold mb-3">Get In Touch</h2>
+                    <p class="lead text-muted">Let's plan your dream vacation together</p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <form class="contact-form shadow p-4 rounded bg-light">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="name" class="form-label">Full Name</label>
+                                <input type="text" class="form-control" id="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="email" class="form-label">Email Address</label>
+                                <input type="email" class="form-control" id="email" placeholder="john@example.com" required>
+                            </div>
+                            <div class="col-12">
+                                <label for="destination" class="form-label">Destination of Interest</label>
+                                <select class="form-select" id="destination" required>
+                                    <option value="">Select a destination...</option>
+                                    <option value="paris">Paris, France</option>
+                                    <option value="bali">Bali, Indonesia</option>
+                                    <option value="tokyo">Tokyo, Japan</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea class="form-control" id="message" rows="5" placeholder="Tell us about your travel plans..." required></textarea>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary btn-lg w-100">Send Message</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <p class="mb-0">&copy; 2026 Wonderz Travel Agency. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-twitter fa-lg"></i></a>
+                    <a href="#" class="text-white"><i class="fab fa-youtube fa-lg"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
